@@ -94,5 +94,14 @@ Exemplo
 
 
 
+#### **Notes**: 
+
+Anotações sobre os registros.				
+
+Exemplo
+> ![Screenshot 2023-05-29 at 15 25 11](https://github.com/scieloorg/scms-oca/assets/86991526/4ad4bff8-5e85-418f-a23e-34bc34aa8edd)
+
+
+
 
 
