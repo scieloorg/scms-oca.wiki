@@ -4,7 +4,7 @@
 
 ## Campos dos diretórios de dados: 
 
-#### **Título**: 
+#### **Título** 
 
 Título do item
 
@@ -20,14 +20,14 @@ Exemplo
 > <img width="952" alt="Screenshot 2023-05-29 at 14 39 03" src="https://github.com/scieloorg/scms-oca/assets/86991526/f6f7bf4d-1715-42e3-af94-6856e1c01a2b">
 
 
-#### **Origem**: 
+#### **Origem** 
 
 Instituição a qual o item é subordinado (quando houver). É diferente da instituição.
 
 Exemplo
 > 
 
-#### **Descrição**: 
+#### **Descrição** 
 
 Descrição/representação do item
 
@@ -36,7 +36,7 @@ Exemplo
 
 
 
-#### **Instituição**: 
+#### **Instituição** 
 
 Instituição/empresa ao qual o item registrado pertence.
 
@@ -44,7 +44,7 @@ Exemplo
 > ![Screenshot 2023-05-29 at 15 01 59](https://github.com/scieloorg/scms-oca/assets/86991526/4f910cd4-c9b2-4592-8633-40fb5bc3fd76)
 
 
-#### **Área Temática**: 
+#### **Área Temática** 
 
 Grandes área do conhecimento ao qual pertence o item					
 
@@ -53,7 +53,7 @@ Exemplo
 
 
 
-#### **Palavras chaves**: 
+#### **Palavras chaves** 
 
 Palavras-chaves do item.					
 
@@ -62,7 +62,7 @@ Exemplo
 
 
 
-#### **Prática**: 
+#### **Prática** 
 
 Prática da ciência aberta referente ao item registrado					
 
@@ -71,9 +71,7 @@ Exemplo
 
 
 
-
-
-#### **Classificação**: 
+#### **Classificação** 
 
 Classificação referente ao item registrado					
 
@@ -84,7 +82,7 @@ Exemplo
 
 
 
-#### **Status**: 
+#### **Status**
 
 Status do registro no OCABR					
 
@@ -94,7 +92,7 @@ Exemplo
 
 
 
-#### **Notes**: 
+#### **Notes** 
 
 Anotações sobre os registros.				
 
