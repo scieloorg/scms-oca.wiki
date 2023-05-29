@@ -84,4 +84,15 @@ Exemplo
 
 
 
+#### **Status**: 
+
+Status do registro no OCABR					
+
+Exemplo
+> ![Screenshot 2023-05-29 at 15 22 28](https://github.com/scieloorg/scms-oca/assets/86991526/9dd24fb5-5fe3-4f73-9a32-10a854117b8f)
+
+
+
+
+
 
