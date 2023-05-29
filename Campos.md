@@ -53,5 +53,35 @@ Exemplo
 
 
 
+#### **Palavras chaves**: 
+
+Palavras-chaves do item.					
+
+Exemplo
+> ![Screenshot 2023-05-29 at 15 09 59](https://github.com/scieloorg/scms-oca/assets/86991526/26092e3a-b599-49a3-a035-0fc479ed96b2)
+
+
+
+#### **Prática**: 
+
+Prática da ciência aberta referente ao item registrado					
+
+Exemplo
+> ![Screenshot 2023-05-29 at 15 13 41](https://github.com/scieloorg/scms-oca/assets/86991526/264d76ec-7b8e-499b-bbea-824c7b558288)
+
+
+
+
+
+#### **Classificação**: 
+
+Classificação referente ao item registrado					
+
+Exemplo
+> ![Screenshot 2023-05-29 at 15 18 08](https://github.com/scieloorg/scms-oca/assets/86991526/36ee9350-fb30-4718-a73c-c8f587ad5c94)
+
+
+
+
 
 
