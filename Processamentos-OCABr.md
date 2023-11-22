@@ -35,3 +35,14 @@ Tela de exemplo da área administrativa:
 
 ![Screenshot 2023-11-22 at 13 30 29](https://github.com/scieloorg/scms-oca/assets/86991526/a3752da9-6f05-411b-93ad-ae69809b0010)
 ![Screenshot 2023-11-22 at 13 30 36](https://github.com/scieloorg/scms-oca/assets/86991526/4d87e69f-46a8-4206-9841-78abe6f2ba24)
+
+
+## Carrega todos os concepts(conceitos) do OpenALex
+
+> Parâmetros possíveis de execução:
+> `{ "delete":true}`
+
+
+Descrição dos parâmetros:
+
+* **delete**: A boolean to remove all concept before process, **attention** any data that refere concepts will lost the reference.
