@@ -46,3 +46,14 @@ Tela de exemplo da área administrativa:
 Descrição dos parâmetros:
 
 * **delete**: A boolean to remove all concept before process, **attention** any data that refere concepts will lost the reference.
+
+
+## Carrega todas as instituições do OpenAlex(SourceInstitution)
+
+> Parâmetros possíveis de execução:
+> `{"length": null, "country":null}`
+
+Descrição dos parâmetros:
+
+* **length**: A integer to indicate the size of the institutions to process.
+* **country**: A string represent the code of country to be get from OpenAlex.
