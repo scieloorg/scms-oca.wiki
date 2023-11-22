@@ -1,6 +1,6 @@
 # Processamentos 
 
-## Carrega artigos da origem para o modelo de artigo
+## Carregar artigos da origem para o modelo de artigo
 
 > Parâmetros possíveis de execução:
 > `{ "size":null, "loop_size":1000, "institution_id":null, "year":2012}`
