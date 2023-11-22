@@ -57,3 +57,10 @@ Descrição dos parâmetros:
 
 * **length**: A integer to indicate the size of the institutions to process.
 * **country**: A string represent the code of country to be get from OpenAlex.
+
+
+Tela de exemplo da área administrativa:
+
+![Screenshot 2023-11-22 at 15 02 35](https://github.com/scieloorg/scms-oca/assets/86991526/1c94ba2c-a6d8-40e1-bece-181b3980cef2)
+![Screenshot 2023-11-22 at 15 02 28](https://github.com/scieloorg/scms-oca/assets/86991526/a1cfa736-957d-416b-bcb2-4b1cd947d0f4)
+
