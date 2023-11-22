@@ -65,3 +65,14 @@ Tela de exemplo da área administrativa:
 ![Screenshot 2023-11-22 at 15 02 35](https://github.com/scieloorg/scms-oca/assets/86991526/1c94ba2c-a6d8-40e1-bece-181b3980cef2)
 
 
+## Atualiza a relação entre o modelo de instituição e as instituições do OpenALex
+
+> Parâmetros possíveis de execução:
+> `{"source":"MEC"}`
+
+
+Tela de exemplo da área administrativa:
+
+![Screenshot 2023-11-22 at 15 21 53](https://github.com/scieloorg/scms-oca/assets/86991526/ef88ab31-fb5a-4e35-b063-8c8ffbd7fb94)
+![Screenshot 2023-11-22 at 15 21 59](https://github.com/scieloorg/scms-oca/assets/86991526/35d5e5cd-1a2b-4851-9463-763ef089564b)
+
