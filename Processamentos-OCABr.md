@@ -1,6 +1,25 @@
 # Processamentos 
 
-## Carregar artigos da origem para o modelo de artigo
+## Carrega dados do OpenALex para o modelo de ``origem artigos``(SourceArticle)
+### 
+
+> Parâmetros possíveis de execução:
+> `{"date": 2012, "length": null, "country": "BR"}`
+
+Descrição dos parâmetros:
+
+* **date**: A integer representing the date range in the format 'YYYY'.
+* **length**: A integer that determine the quantity of item to be get from OpenAlex.
+* **country**: A string represent the code of country to be get from OpenAlex.
+
+Tela de exemplo da área administrativa:
+
+![Screenshot 2023-11-22 at 13 56 14](https://github.com/scieloorg/scms-oca/assets/86991526/16ce30fc-7fcd-4694-b1ee-3a7602766f40)
+
+![Screenshot 2023-11-22 at 13 56 21](https://github.com/scieloorg/scms-oca/assets/86991526/7e66c953-59a3-4c29-8d7c-158029e28112)
+
+
+## Carrega artigos da origem para o modelo de artigo
 
 > Parâmetros possíveis de execução:
 > `{ "size":null, "loop_size":1000, "institution_id":null, "year":2012}`
