@@ -1,5 +1,5 @@
 
-# 📄 Documentação de Processamento dos Dados do OpenAlex no Projeto OCABr
+# Documentação de Processamento dos Dados do OpenAlex no Projeto OCABr
 
 ## Visão Geral
 
