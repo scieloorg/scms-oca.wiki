@@ -1,7 +1,7 @@
 
 # 📄 Documentação de Processamento dos Dados do OpenAlex no Projeto OCABr
 
-## 🔥 Visão Geral
+## Visão Geral
 
 Para incluir os dados do OpenAlex no projeto OCABr, é necessário executar uma sequência de comandos de linha de comando.
 
@@ -9,7 +9,7 @@ A ordem é **fundamental**, pois existem dependências entre os dados e os índi
 
 ---
 
-## 🗺️ 1. Criação dos Índices Auxiliares
+## 1. Criação dos Índices Auxiliares
 
 Execute o script para criar os índices auxiliares no Elasticsearch:
 
@@ -17,7 +17,7 @@ Execute o script para criar os índices auxiliares no Elasticsearch:
 python manage.py runscript create_auxiliary_indexes
 ```
 
-### ✅ Esse script irá criar os seguintes índices:
+### Esse script irá criar os seguintes índices:
 
 - `regionsbra` → Dados de cidades, estados e regiões do Brasil
 - `regionscon` → Dados das regiões continentais (América do Sul, Europa, etc.)
@@ -25,11 +25,11 @@ python manage.py runscript create_auxiliary_indexes
 
 ---
 
-## 📚 2. Processamento dos Registros OpenAlex
+## 2. Processamento dos Registros OpenAlex
 
 Execute o seguinte script para processar os arquivos `.jsonl` do OpenAlex, enriquecendo e indexando no Elasticsearch.
 
-### 🔧 Com multiprocessing ativado:
+### Com multiprocessing ativado:
 
 ```bash
 python manage.py runscript process_works --script-args /caminho/dos/arquivos 1 4 INFO False
@@ -41,7 +41,7 @@ python manage.py runscript process_works --script-args /caminho/dos/arquivos 1 4
 - `INFO` → Nível de log (`DEBUG`, `INFO`, `WARN`, `ERROR`)
 - `False` → Desabilita multiprocessing (`False` para usar multiprocessing)
 
-### 🔧 Sem multiprocessing:
+### Sem multiprocessing:
 
 ```bash
 python manage.py runscript process_works --script-args /caminho/dos/arquivos 10 2 DEBUG True
@@ -49,7 +49,7 @@ python manage.py runscript process_works --script-args /caminho/dos/arquivos 10 
 
 - Último parâmetro `True` significa **desabilitar multiprocessing**, processando em modo sequencial.
 
-### 🚀 Execução mínima (obrigatório apenas o diretório):
+### Execução mínima (obrigatório apenas o diretório):
 
 ```bash
 python manage.py runscript process_works --script-args /caminho/dos/arquivos
@@ -57,7 +57,7 @@ python manage.py runscript process_works --script-args /caminho/dos/arquivos
 
 ---
 
-## 💾 3. Download dos Dados do OpenAlex
+## 3. Download dos Dados do OpenAlex
 
 Para baixar a base de dados completa (snapshot) do OpenAlex:
 
@@ -69,17 +69,17 @@ aws s3 sync "s3://openalex/data/works" "openalex-snapshot" --no-sign-request
 
 ---
 
-## 📂 4. Organização dos Arquivos por Ano
+## 4. Organização dos Arquivos por Ano
 
 Agrupar os arquivos JSONL em pastas separadas por ano para facilitar o processamento.
 
-### 🔧 Uso:
+### Uso:
 
 ```bash
 python manage.py runscript group_by_year --script-args <data_dir> <out_dir> <start_year> <end_year> <processes> <log_level>
 ```
 
-### 🔥 Exemplo de execução:
+### Exemplo de execução:
 
 ```bash
 python manage.py runscript group_files_works_by_year --script-args /caminho/openalex/snapshot /caminho/output 2020 2024 1 DEBUG
@@ -94,32 +94,30 @@ python manage.py runscript group_files_works_by_year --script-args /caminho/open
 
 ---
 
-## ✅ Resumo da Sequência Recomendada
+## Resumo da Sequência Recomendada
 
-1️⃣ **Criar os índices auxiliares:**
+**Criar os índices auxiliares:**
 
 ```bash
 python manage.py runscript create_auxiliary_indexes
 ```
 
-2️⃣ **Organizar os dados do OpenAlex por ano:**
+**Organizar os dados do OpenAlex por ano:**
 
 ```bash
 python manage.py runscript group_files_works_by_year --script-args /snapshot /output 2020 2024 2 INFO
 ```
 
-3️⃣ **Processar os registros do OpenAlex e enviar ao Elasticsearch:**
+**Processar os registros do OpenAlex e enviar ao Elasticsearch:**
 
 ```bash
 python manage.py runscript process_works --script-args /output
 ```
 
----
 
-## 📌 Observação Importante
+## Observação Importante
 
 - A sequência de execução é **obrigatória**.
 - A criação dos índices auxiliares deve ocorrer **antes** de processar os dados do OpenAlex.
 - Os scripts fazem enriquecimento geográfico e temático, baseando-se nos índices auxiliares (`regionsbra`, `regionscon`, `thematicareas`).
 
----
