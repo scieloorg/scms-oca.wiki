@@ -8,6 +8,11 @@ Para agrupar os dados por ano, exemplo do ano 2020:
 
 ``nohup python transform.py group --data-dir /var/www/ocabr/data/openalex-snapshot/data/works/ --out-dir /var/www/ocabr/data/ --start-year=2020 --end-year=2020 --processes 1 &``
 
+
+Link para verificar a quantidade de dados no OpenAlex: 
+
+[OpenAlex contagem de documentos 2019:2024](https://api.openalex.org/works?filter=publication_year:2019-2024&group_by=publication_year)
+
 Para criar o índice da fonte OpenAlex com os tipos corretos, segue o mapeamento dos campos: 
 
 ```json
